@@ -4,22 +4,80 @@
   "kicker": "Tutorial",
   "briefing": "Priya thinks Ben is hiding something. He's been weird all week.",
   "cards": [
-    { "id": "ben", "rel": "Engaged? Not yet.", "story": "Thursday I was at the office till seven." },
-    { "id": "priya", "rel": "Ben's girlfriend.", "story": "Thursday I was at book club." }
+    {
+      "id": "ben",
+      "rel": "Engaged? Not yet.",
+      "story": "Thursday I was at the office till seven."
+    },
+    {
+      "id": "priya",
+      "rel": "Ben's girlfriend.",
+      "story": "Thursday I was at book club."
+    }
   ],
   "clues": [
-    { "id": "C1", "title": "A friend's photo, Thursday", "kind": "photo", "art": "art/tut-photo.svg",
+    {
+      "id": "C1",
+      "title": "A friend's photo, Thursday",
+      "kind": "photo",
+      "art": "art/tut-photo.svg",
       "artAlt": "Dusk on a town street. Through a jeweller's window, a man in a mustard jumper hugs a woman in a black blazer.",
-      "sign": "HARTLEY'S", "meta": "Posted by Lauren · Thu 18:40 · King Street", "caption": "\"Isn't that Ben?? 👀\"" },
-    { "id": "C2", "title": "Priya to her sister, Thursday", "kind": "texts",
-      "thread": { "name": "Anjali", "me": "priya", "msgs": [ { "who": "priya", "time": "Thu 18:45", "text": "At book club. Ben's being weird, keeps hiding his phone 🙄" } ] } },
-    { "id": "C3", "title": "Gemma at Hartley's Jewellers", "kind": "statement", "speaker": "gemma",
-      "lines": [ "That's me in the photo. I work here.",
-                 "He hugged me when I said the ring would be ready for Saturday.",
-                 "Please don't spoil it." ] }
+      "sign": "HARTLEY'S",
+      "meta": "Posted by Lauren · Thu 18:40 · King Street",
+      "caption": "\"Isn't that Ben?? 👀\""
+    },
+    {
+      "id": "C2",
+      "title": "Priya to her sister, Thursday",
+      "kind": "texts",
+      "thread": {
+        "name": "Anjali",
+        "me": "priya",
+        "msgs": [
+          {
+            "who": "priya",
+            "time": "Thu 18:45",
+            "text": "At book club. Ben's being weird, keeps hiding his phone 🙄"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C3",
+      "title": "Gemma at Hartley's Jewellers",
+      "kind": "statement",
+      "speaker": "gemma",
+      "lines": [
+        "That's me in the photo. I work here.",
+        "He hugged me when I said the ring would be ready for Saturday.",
+        "Please don't spoil it."
+      ]
+    }
   ],
-  "lead": { "title": "Ask at Hartley's Jewellers", "note": "Leads normally cost points. This one's on the house." },
+  "lead": {
+    "title": "Ask at Hartley's Jewellers",
+    "note": "Leads normally cost points. This one's on the house."
+  },
   "ending": "Ben proposes on Saturday. Priya says yes. Nobody was cheating.",
-  "lessons": [ "Clues can be true and still mislead.", "A lie isn't always an affair.", "Proof is two things that can't both be true." ],
-  "bridge": "You worked out what Ben was hiding. But could you prove it? In today's case you'll need to connect two pieces of evidence."
+  "lessons": [
+    "Clues can be true and still mislead.",
+    "A lie isn't always an affair.",
+    "Pin two clues together to show what happened."
+  ],
+  "bridge": "You worked out what Ben was hiding. But could you prove it? In today's case you'll need to connect two pieces of evidence.",
+  "trueLabel": "True · he was at the office",
+  "falseLabel": "False · he was somewhere else",
+  "explanation": "At 18:40 he was on King Street. His story is false. What is he hiding?",
+  "storyHint": "Check the time on the photo.",
+  "hideHint": "Read what Gemma said about the ring.",
+  "pinHint": "Which clue puts him somewhere else while he says he was at work?",
+  "proof": [
+    "story",
+    "C1"
+  ],
+  "answer": {
+    "story": "false",
+    "hide": "else",
+    "second": "true"
+  }
 }

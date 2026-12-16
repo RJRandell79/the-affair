@@ -14,8 +14,8 @@
   "board": [
     {
       "id": "charlotte",
-      "rel": "Married to Daniel. Sophie's close friend.",
-      "story": "Friday I stayed over at my sister Jo's. Saturday I was home all evening."
+      "rel": "Married to Daniel. Born Charlotte Whitfield. Sophie's close friend.",
+      "story": "Friday I stayed over at my sister Jo’s. Saturday I was home all evening."
     },
     {
       "id": "daniel",
@@ -25,12 +25,12 @@
     {
       "id": "sophie",
       "rel": "Married to Mark. Charlotte's close friend.",
-      "story": "I drove to Leeds on Saturday evening and stayed with my sister Lou."
+      "story": "I was in Leeds with Lou on Saturday evening."
     },
     {
       "id": "mark",
       "rel": "Married to Sophie. Turns 40 in February.",
-      "story": "Friday was five-a-side and a pint. Saturday I never left the house: football."
+      "story": "Friday I was home alone by nine. Didn’t go out again until Sunday."
     }
   ],
   "opening": [
@@ -69,13 +69,14 @@
         ],
         [
           "Sat",
-          "D – office, LATE"
+          "D – office until midnight"
         ],
         [
           "Sun",
           "Lunch @ S&M's 1pm – bring wine!"
         ]
-      ]
+      ],
+      "caption": "Whiteboard calendar on the fridge door."
     },
     {
       "id": "E3",
@@ -132,7 +133,17 @@
               {
                 "who": "charlotte",
                 "time": "Fri 19:12",
-                "text": "Jo's covering. See you at 8.30 x"
+                "text": "Jo’s covering for me. I’ll keep the room till morning. See you at 8.30 x"
+              },
+              {
+                "who": "them",
+                "time": "Fri 23:19",
+                "text": "I told her the doorbell clock’s fast. It’s spot on. I set it myself."
+              },
+              {
+                "who": "them",
+                "time": "Sat 07:14",
+                "text": "Last night was worth the risk. Still taste your lipstick. Same room tonight?"
               },
               {
                 "who": "them",
@@ -176,13 +187,13 @@
               "Fri",
               "214",
               "C. Whitfield",
-              "Check-in 20:24 · keys returned Sat 07:10 · paid cash"
+              "ID checked · Charlotte Whitfield · checked in 20:24 · keys returned Sat 07:10"
             ],
             [
               "Sat",
               "214",
               "C. Whitfield",
-              "Booked 18:05 · cancelled 22:16 · no-show"
+              "Reserved 18:05 · cancelled 22:16 · no-show"
             ]
           ]
         },
@@ -202,8 +213,14 @@
             [
               "Sat 15:00",
               "Function Suite viewing",
-              "S. Hale",
-              "Private party, Sat 14 Feb. \"Surprise 40th!\" £250 deposit paid"
+              "Sophie Hale",
+              "Surprise 40th for Mark · £250 paid · see branch diary"
+            ],
+            [
+              "Sat 19:10",
+              "Leeds branch · cake tasting",
+              "Sophie Hale + Lou",
+              "Both attended. Deliver to Kingsmere for Mark’s party."
             ]
           ]
         }
@@ -221,10 +238,10 @@
           "role": "genuine",
           "speaker": "kasia",
           "lines": [
-            "Friday? Quiz night, so I'm sure.",
-            "Quarter past eight, a fella took a bottle of prosecco and two glasses up to 214.",
-            "Wouldn't put it on the room. Left his mobile for the tab: 07700 900417.",
-            "Gone before half eleven. Kept checking his watch."
+            "Friday, just after half eight. I took prosecco up to 214 at the Albany.",
+            "Charlotte Ashby opened the door. I know her from the events team. She was kissing a bloke in the doorway.",
+            "He paid cash. I asked for a mobile for the loyalty points. 07700 900417. I still have the slip.",
+            "I saw him leave at eleven. Same steel watch. He stopped to set it by the clock over the bar."
           ]
         }
       ]
@@ -242,7 +259,7 @@
           "speaker": "jo",
           "lines": [
             "Stayed with me? I was at a hen do in York from Friday lunchtime.",
-            "She asked me to say she was here if anyone asked.",
+            "Charlotte rang from the Albany at nine. Asked me to say she was sleeping here if Daniel called.",
             "Said she needed a night to think about things with Daniel.",
             "Whitfield girls don't drop each other in it, so that's all you're getting."
           ]
@@ -287,7 +304,17 @@
               {
                 "who": "daniel",
                 "time": "Sat 19:20",
-                "text": "Can't talk, dinner with Halcyon. Wish me luck. Not a word to Charlotte till it's real."
+                "text": "At Marlowe’s for my Halcyon interview. Don’t tell Charlotte till I’ve got the job."
+              },
+              {
+                "who": "sophie",
+                "time": "Sat 19:23",
+                "text": "Did Mark go for drinks yesterday? It caught him coming in at 23:18. He says the doorbell clock’s hours out."
+              },
+              {
+                "who": "daniel",
+                "time": "Sat 20:05",
+                "text": "No idea. Gareth’s gone to order steaks. If Charlotte asks, I’m still at the office."
               }
             ]
           }
@@ -338,7 +365,7 @@
             "Paid by card, Sat 21:12",
             "£146.20"
           ],
-          "back": "Gareth Price – Halcyon Homes – offer by Fri?"
+          "back": "Daniel Ashby · interview with Gareth Price, Halcyon Homes · offer by Friday. Keep quiet until signed."
         }
       ]
     }
@@ -417,10 +444,6 @@
         "L1-M01"
       ],
       [
-        "L2-R01"
-      ],
-      [
-        "L4-W01",
         "L3-W01"
       ]
     ],
@@ -458,26 +481,28 @@
     ],
     "mark.story": [
       [
-        "L1-M01"
+        "E4",
+        "L3-W01"
       ],
       [
-        "L3-W01"
+        "L1-M01",
+        "L5-M01",
+        "E4"
       ]
     ],
     "mark.hiding": [
       [
+        "E4",
         "L1-M01"
       ],
       [
+        "E4",
         "L3-W01"
       ]
     ],
     "where": [
       [
         "L1-M01"
-      ],
-      [
-        "L2-R01"
       ],
       [
         "L3-W01"
@@ -488,7 +513,8 @@
     {
       "item": "E3",
       "releasedBy": [
-        "L5-M01"
+        "L5-M01",
+        "L2-R02"
       ]
     },
     {
@@ -520,7 +546,7 @@
   "reveal": {
     "kicker": "Exclusive",
     "headline": "Room 214",
-    "standfirst": "Charlotte Ashby and Mark Hale spent Friday night at the Albany. Saturday's encore was called off at 22:14.",
+    "standfirst": "Charlotte Ashby and Mark Hale met at the Albany on Friday night. Saturday’s encore was called off at 22:14.",
     "art": "art/reveal-001.svg",
     "artAlt": "A hotel corridor at night. A door marked 214 stands half open; a man's arm with a steel watch holds it, a woman's hand with a gold ring on his shoulder.",
     "beats": [
@@ -532,19 +558,28 @@
         ]
       },
       {
-        "time": "Fri 20:15",
-        "text": "Mark carries prosecco and two glasses up to Room 214, leaving his own number for the bar tab.",
+        "time": "Fri 20:24",
+        "text": "\"C. Whitfield\" checks in. Whitfield is Charlotte's maiden name; Jo, in York, covers for her.",
+        "ev": [
+          "L2-R01",
+          "L4-W01"
+        ]
+      },
+      {
+        "time": "Fri 20:35",
+        "text": "Kasia delivers prosecco and sees Charlotte kissing the man whose mobile matches Mark’s.",
         "ev": [
           "L3-W01",
           "E4"
         ]
       },
       {
-        "time": "Fri 20:24",
-        "text": "\"C. Whitfield\" checks in. Whitfield is Charlotte's maiden name; Jo, in York, covers for her.",
+        "time": "Fri 23:18",
+        "text": "Mark arrives home, more than two hours after he claimed. The doorbell records him.",
         "ev": [
-          "L2-R01",
-          "L4-W01"
+          "L5-M01",
+          "L1-M01",
+          "L3-W01"
         ]
       },
       {
@@ -579,7 +614,7 @@
       },
       {
         "time": "Sat 22:14",
-        "text": "Daniel got home two hours early. Charlotte cancels: \"He's home early.\"",
+        "text": "Daniel is back before midnight. Charlotte calls off the second night.",
         "ev": [
           "E1",
           "L1-M01"
@@ -611,6 +646,7 @@
     "partner": {
       "names": "Charlotte and Mark",
       "hint": "E4 with L1-M01 or L3-W01, the same phone number"
-    }
+    },
+    "door": "214"
   }
 }

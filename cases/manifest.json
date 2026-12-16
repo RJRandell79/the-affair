@@ -1,0 +1,5 @@
+{
+  "setting": "Kingsmere",
+  "tutorial": "case-000.json",
+  "cases": ["case-001.json"]
+}
