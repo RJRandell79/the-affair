@@ -1,0 +1,616 @@
+{
+  "id": "001",
+  "title": "The Saturday Alibi",
+  "difficulty": "easy",
+  "budget": 7,
+  "cover": {
+    "kicker": "Case 001",
+    "dateline": "Kingsmere · Sunday, 11:40",
+    "standfirst": "Four people. Two couples. One affair.",
+    "briefing": "Somewhere between Friday evening and Sunday lunch, somebody was unfaithful. Lunch at the Hales' is at one. Work it out before the gravy.",
+    "art": "art/cover-001.svg",
+    "artAlt": "A phone lighting up on a bedside table in a dark room."
+  },
+  "board": [
+    {
+      "id": "charlotte",
+      "rel": "Married to Daniel. Sophie's close friend.",
+      "story": "Friday I stayed over at my sister Jo's. Saturday I was home all evening."
+    },
+    {
+      "id": "daniel",
+      "rel": "Married to Charlotte. Mark's best mate.",
+      "story": "Saturday I was at the office until about half nine, then came home."
+    },
+    {
+      "id": "sophie",
+      "rel": "Married to Mark. Charlotte's close friend.",
+      "story": "I drove to Leeds on Saturday evening and stayed with my sister Lou."
+    },
+    {
+      "id": "mark",
+      "rel": "Married to Sophie. Turns 40 in February.",
+      "story": "Friday was five-a-side and a pint. Saturday I never left the house: football."
+    }
+  ],
+  "opening": [
+    {
+      "id": "E1",
+      "title": "A screenshot, sent anonymously",
+      "kind": "texts",
+      "role": "genuine",
+      "caption": "Sent to the group chat on Sunday morning. The names have been cropped out.",
+      "thread": {
+        "name": "(name cropped)",
+        "me": "B",
+        "msgs": [
+          {
+            "who": "A",
+            "time": "Sat 22:13",
+            "text": "Are you still coming tonight? Room's booked again."
+          },
+          {
+            "who": "B",
+            "time": "Sat 22:14",
+            "text": "I can't. He's home early. Tomorrow instead?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "E2",
+      "title": "The Ashbys' fridge calendar",
+      "kind": "calendar",
+      "role": "contextual",
+      "rows": [
+        [
+          "Fri",
+          "C – Jo's (stopping over)"
+        ],
+        [
+          "Sat",
+          "D – office, LATE"
+        ],
+        [
+          "Sun",
+          "Lunch @ S&M's 1pm – bring wine!"
+        ]
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Daniel's lock screen, Thursday night",
+      "kind": "notification",
+      "role": "misleading",
+      "time": "23:48",
+      "date": "Thursday",
+      "app": "WhatsApp",
+      "sender": "Sophie Hale",
+      "body": "Saturday's sorted. Don't you DARE tell him 🤫"
+    },
+    {
+      "id": "E4",
+      "title": "A text to Daniel, Saturday night",
+      "kind": "texts",
+      "role": "contextual",
+      "thread": {
+        "name": "Mark Hale",
+        "number": "07700 900417",
+        "me": "daniel",
+        "msgs": [
+          {
+            "who": "mark",
+            "time": "Sat 21:52",
+            "text": "Did you SEE that?! 3–1 😂"
+          }
+        ]
+      }
+    }
+  ],
+  "leads": [
+    {
+      "id": "L1",
+      "title": "Recover Charlotte's deleted messages",
+      "cost": 4,
+      "items": [
+        {
+          "id": "L1-M01",
+          "title": "Charlotte's deleted thread",
+          "kind": "texts",
+          "role": "genuine",
+          "caption": "Restored from Charlotte's phone backup.",
+          "thread": {
+            "name": "Fleece Plumbing",
+            "number": "07700 900417",
+            "me": "charlotte",
+            "msgs": [
+              {
+                "who": "them",
+                "time": "Fri 19:10",
+                "text": "Albany, Room 214. Side door by the car park."
+              },
+              {
+                "who": "charlotte",
+                "time": "Fri 19:12",
+                "text": "Jo's covering. See you at 8.30 x"
+              },
+              {
+                "who": "them",
+                "time": "Sat 22:13",
+                "text": "Are you still coming tonight? Room's booked again."
+              },
+              {
+                "who": "charlotte",
+                "time": "Sat 22:14",
+                "text": "I can't. He's home early. Tomorrow instead?"
+              },
+              {
+                "who": "charlotte",
+                "time": "Sun 08:03",
+                "text": "Lunch at yours is going to be torture."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Check the Albany Hotel register",
+      "cost": 2,
+      "items": [
+        {
+          "id": "L2-R01",
+          "title": "Albany Hotel: room register",
+          "kind": "register",
+          "role": "genuine",
+          "heading": "THE ALBANY · Guest register (extract)",
+          "cols": [
+            "Date",
+            "Room",
+            "Guest",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Fri",
+              "214",
+              "C. Whitfield",
+              "Check-in 20:24 · keys returned Sat 07:10 · paid cash"
+            ],
+            [
+              "Sat",
+              "214",
+              "C. Whitfield",
+              "Booked 18:05 · cancelled 22:16 · no-show"
+            ]
+          ]
+        },
+        {
+          "id": "L2-R02",
+          "title": "Albany Hotel: events diary",
+          "kind": "register",
+          "role": "misleading",
+          "heading": "THE ALBANY · Events diary",
+          "cols": [
+            "When",
+            "What",
+            "Contact",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Sat 15:00",
+              "Function Suite viewing",
+              "S. Hale",
+              "Private party, Sat 14 Feb. \"Surprise 40th!\" £250 deposit paid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Interview Kasia, the Albany's bartender",
+      "cost": 2,
+      "items": [
+        {
+          "id": "L3-W01",
+          "title": "Kasia's statement",
+          "kind": "statement",
+          "role": "genuine",
+          "speaker": "kasia",
+          "lines": [
+            "Friday? Quiz night, so I'm sure.",
+            "Quarter past eight, a fella took a bottle of prosecco and two glasses up to 214.",
+            "Wouldn't put it on the room. Left his mobile for the tab: 07700 900417.",
+            "Gone before half eleven. Kept checking his watch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "title": "Speak to Charlotte's sister, Jo Whitfield",
+      "cost": 2,
+      "items": [
+        {
+          "id": "L4-W01",
+          "title": "Jo's statement",
+          "kind": "statement",
+          "role": "contextual",
+          "speaker": "jo",
+          "lines": [
+            "Stayed with me? I was at a hen do in York from Friday lunchtime.",
+            "She asked me to say she was here if anyone asked.",
+            "Said she needed a night to think about things with Daniel.",
+            "Whitfield girls don't drop each other in it, so that's all you're getting."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "title": "Recover Sophie's deleted WhatsApps",
+      "cost": 3,
+      "items": [
+        {
+          "id": "L5-M01",
+          "title": "Sophie and Daniel's thread",
+          "kind": "texts",
+          "role": "release",
+          "caption": "Restored from Sophie's phone backup.",
+          "thread": {
+            "name": "Daniel Ashby",
+            "me": "sophie",
+            "msgs": [
+              {
+                "who": "sophie",
+                "time": "Thu 23:48",
+                "text": "Saturday's sorted. Don't you DARE tell him 🤫"
+              },
+              {
+                "who": "daniel",
+                "time": "Thu 23:50",
+                "text": "Lips sealed. He'll never guess."
+              },
+              {
+                "who": "sophie",
+                "time": "Sat 15:40",
+                "text": "Booked!! Albany suite, £250 deposit. 40 is a big one."
+              },
+              {
+                "who": "sophie",
+                "time": "Sat 19:02",
+                "text": "[Photo: Sophie and her sister Lou, a Leeds wine bar] Lou says hi. Off duty now 🍷"
+              },
+              {
+                "who": "daniel",
+                "time": "Sat 19:20",
+                "text": "Can't talk, dinner with Halcyon. Wish me luck. Not a word to Charlotte till it's real."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "L6",
+      "title": "Search Daniel's jacket",
+      "cost": 2,
+      "items": [
+        {
+          "id": "L6-D01",
+          "title": "A receipt from Daniel's inside pocket",
+          "kind": "receipt",
+          "role": "misleading",
+          "header": [
+            "MARLOWE'S",
+            "Abbey Square, Kingsmere"
+          ],
+          "rows": [
+            [
+              "Table 6",
+              "2 covers"
+            ],
+            [
+              "Opened",
+              "Sat 19:31"
+            ],
+            [
+              "2 × Steak frites",
+              "£58.00"
+            ],
+            [
+              "Rioja Reserva",
+              "£62.00"
+            ],
+            [
+              "2 × Espresso",
+              "£7.00"
+            ],
+            [
+              "Service",
+              "£19.20"
+            ]
+          ],
+          "total": [
+            "Paid by card, Sat 21:12",
+            "£146.20"
+          ],
+          "back": "Gareth Price – Halcyon Homes – offer by Fri?"
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "albany",
+      "name": "The Albany Hotel"
+    },
+    {
+      "id": "marlowes",
+      "name": "Marlowe's"
+    },
+    {
+      "id": "jos",
+      "name": "Jo's flat"
+    },
+    {
+      "id": "hales",
+      "name": "The Hales' house"
+    },
+    {
+      "id": "office",
+      "name": "Daniel's office"
+    },
+    {
+      "id": "elsewhere",
+      "name": "Somewhere else"
+    }
+  ],
+  "solution": {
+    "cards": {
+      "charlotte": {
+        "story": false,
+        "hiding": "affair"
+      },
+      "daniel": {
+        "story": false,
+        "hiding": "else"
+      },
+      "sophie": {
+        "story": true,
+        "hiding": "else"
+      },
+      "mark": {
+        "story": false,
+        "hiding": "affair"
+      }
+    },
+    "where": "albany",
+    "partnerProofs": [
+      [
+        "E4",
+        "L1-M01"
+      ],
+      [
+        "E4",
+        "L3-W01"
+      ]
+    ]
+  },
+  "proves": {
+    "charlotte.story": [
+      [
+        "L1-M01"
+      ],
+      [
+        "L2-R01"
+      ],
+      [
+        "L4-W01"
+      ]
+    ],
+    "charlotte.hiding": [
+      [
+        "L1-M01"
+      ],
+      [
+        "L2-R01"
+      ],
+      [
+        "L4-W01",
+        "L3-W01"
+      ]
+    ],
+    "daniel.story": [
+      [
+        "L5-M01"
+      ],
+      [
+        "L6-D01"
+      ]
+    ],
+    "daniel.hiding": [
+      [
+        "L5-M01"
+      ],
+      [
+        "L6-D01"
+      ]
+    ],
+    "sophie.story": [
+      [
+        "L5-M01"
+      ],
+      [
+        "L2-R02"
+      ]
+    ],
+    "sophie.hiding": [
+      [
+        "L5-M01"
+      ],
+      [
+        "L2-R02"
+      ]
+    ],
+    "mark.story": [
+      [
+        "L1-M01"
+      ],
+      [
+        "L3-W01"
+      ]
+    ],
+    "mark.hiding": [
+      [
+        "L1-M01"
+      ],
+      [
+        "L3-W01"
+      ]
+    ],
+    "where": [
+      [
+        "L1-M01"
+      ],
+      [
+        "L2-R01"
+      ],
+      [
+        "L3-W01"
+      ]
+    ]
+  },
+  "misleading": [
+    {
+      "item": "E3",
+      "releasedBy": [
+        "L5-M01"
+      ]
+    },
+    {
+      "item": "L2-R02",
+      "releasedBy": [
+        "L5-M01",
+        "L2-R02"
+      ]
+    },
+    {
+      "item": "L6-D01",
+      "releasedBy": [
+        "L6-D01",
+        "L5-M01"
+      ]
+    }
+  ],
+  "suspicion": {
+    "opening": [
+      "daniel",
+      "sophie"
+    ],
+    "turn": "L5-M01",
+    "click": [
+      "E4",
+      "L1-M01"
+    ]
+  },
+  "reveal": {
+    "kicker": "Exclusive",
+    "headline": "Room 214",
+    "standfirst": "Charlotte Ashby and Mark Hale spent Friday night at the Albany. Saturday's encore was called off at 22:14.",
+    "art": "art/reveal-001.svg",
+    "artAlt": "A hotel corridor at night. A door marked 214 stands half open; a man's arm with a steel watch holds it, a woman's hand with a gold ring on his shoulder.",
+    "beats": [
+      {
+        "time": "Fri 19:10",
+        "text": "Mark texts Charlotte the room number from a phone she's saved as \"Fleece Plumbing\".",
+        "ev": [
+          "L1-M01"
+        ]
+      },
+      {
+        "time": "Fri 20:15",
+        "text": "Mark carries prosecco and two glasses up to Room 214, leaving his own number for the bar tab.",
+        "ev": [
+          "L3-W01",
+          "E4"
+        ]
+      },
+      {
+        "time": "Fri 20:24",
+        "text": "\"C. Whitfield\" checks in. Whitfield is Charlotte's maiden name; Jo, in York, covers for her.",
+        "ev": [
+          "L2-R01",
+          "L4-W01"
+        ]
+      },
+      {
+        "time": "Sat 07:10",
+        "text": "Keys returned. Charlotte goes home \"from Jo's\".",
+        "ev": [
+          "L2-R01"
+        ]
+      },
+      {
+        "time": "Sat 15:00",
+        "text": "Sophie views the Albany's function suite for Mark's surprise 40th, then drives to Leeds.",
+        "ev": [
+          "L2-R02",
+          "L5-M01"
+        ]
+      },
+      {
+        "time": "Sat 19:31",
+        "text": "Daniel isn't at the office. He's at Marlowe's with Gareth Price of Halcyon Homes: a job interview over steak.",
+        "ev": [
+          "L6-D01",
+          "L5-M01"
+        ]
+      },
+      {
+        "time": "Sat 21:52",
+        "text": "Mark texts Daniel about the match. The number at the top is the one that gives him away.",
+        "ev": [
+          "E4"
+        ]
+      },
+      {
+        "time": "Sat 22:14",
+        "text": "Daniel got home two hours early. Charlotte cancels: \"He's home early.\"",
+        "ev": [
+          "E1",
+          "L1-M01"
+        ]
+      },
+      {
+        "time": "Sat 22:16",
+        "text": "Room 214 is cancelled. Saturday's rendezvous never happens.",
+        "ev": [
+          "L2-R01"
+        ]
+      }
+    ],
+    "herrings": [
+      {
+        "ev": "E3",
+        "text": "\"Don't you DARE tell him\": Sophie and Daniel were planning Mark's surprise 40th."
+      },
+      {
+        "ev": "L2-R02",
+        "text": "Sophie at the Albany: booking the function suite, not a room."
+      },
+      {
+        "ev": "L6-D01",
+        "text": "Daniel's dinner for two: a job interview with a rival developer he hasn't told Charlotte about."
+      }
+    ],
+    "sting": "Mark's surprise party is booked for the Albany. He's going to be very surprised.",
+    "partner": {
+      "names": "Charlotte and Mark",
+      "hint": "E4 with L1-M01 or L3-W01, the same phone number"
+    }
+  }
+}
